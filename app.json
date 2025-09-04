@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "Apex - Ski Tracker",
+    "slug": "apex-ski-tracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B1D3A"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Apex needs location access to track your skiing and snowboarding runs automatically.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "Apex needs location access to track your skiing and snowboarding runs, even when the app is in the background.",
+        "NSMotionUsageDescription": "Apex uses motion sensors to automatically detect when you're skiing vs riding lifts for accurate tracking."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1D3A"
+      },
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "backgroundColor": "#0B1D3A"
+    },
+    "plugins": [
+      "expo-location",
+      "expo-sensors"
+    ]
+  }
+}
