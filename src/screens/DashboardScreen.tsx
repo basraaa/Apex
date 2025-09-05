@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LinearGradientWrapper } from '../components/LinearGradientWrapper';
 
 // Context
 import { useTracking } from '../context/TrackingContext';
@@ -122,7 +122,7 @@ export default function DashboardScreen() {
 
           {/* Main Action Button */}
           <TouchableOpacity style={styles.mainActionButton} onPress={handleMainAction}>
-            <LinearGradient
+            <LinearGradientWrapper
               colors={trackingState.isTracking ? ['#FF4757', '#FF3742'] : Gradients.primary}
               start={{ x: 0, y: 0 }}
               end={{ x: 1, y: 1 }}
@@ -150,7 +150,7 @@ export default function DashboardScreen() {
                   </Text>
                 </View>
               )}
-            </LinearGradient>
+            </LinearGradientWrapper>
           </TouchableOpacity>
         </View>
 

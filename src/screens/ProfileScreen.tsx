@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LinearGradientWrapperWrapper } from '../components/LinearGradientWrapperWrapper';
 
 // Context
 import { useData } from '../context/DataContext';
@@ -179,7 +179,7 @@ export default function ProfileScreen() {
       >
         {/* Profile Header */}
         <View style={styles.profileHeader}>
-          <LinearGradient
+          <LinearGradientWrapper
             colors={Gradients.primary}
             start={{ x: 0, y: 0 }}
             end={{ x: 1, y: 1 }}
@@ -202,7 +202,7 @@ export default function ProfileScreen() {
             <TouchableOpacity style={styles.shareProfileButton}>
               <Ionicons name="share-outline" size={20} color={Colors.snowWhite} />
             </TouchableOpacity>
-          </LinearGradient>
+          </LinearGradientWrapper>
         </View>
 
         {/* Stats Summary */}

@@ -10,7 +10,7 @@ import {
 } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LinearGradientWrapperWrapper } from '../components/LinearGradientWrapperWrapper';
 
 // Context
 import { useData } from '../context/DataContext';
@@ -180,7 +180,7 @@ export default function SocialScreen() {
           <View style={styles.leaderboardContent}>
             {/* Your Rank Card */}
             <View style={styles.yourRankCard}>
-              <LinearGradient
+              <LinearGradientWrapper
                 colors={Gradients.primary}
                 start={{ x: 0, y: 0 }}
                 end={{ x: 1, y: 1 }}
@@ -196,7 +196,7 @@ export default function SocialScreen() {
                   </Text>
                   <Text style={styles.yourRankStatLabel}>vertical</Text>
                 </View>
-              </LinearGradient>
+              </LinearGradientWrapper>
             </View>
 
             {/* Leaderboard List */}

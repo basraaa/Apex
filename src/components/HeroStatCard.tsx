@@ -7,7 +7,7 @@ import {
   Dimensions,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LinearGradientWrapper } from './LinearGradientWrapper';
 
 // Constants
 import { Colors } from '../constants/Colors';
@@ -82,7 +82,7 @@ export function HeroStatCard({
         },
       ]}
     >
-      <LinearGradient
+      <LinearGradientWrapper
         colors={gradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
@@ -121,7 +121,7 @@ export function HeroStatCard({
             <Text style={styles.subtitle}>{subtitle}</Text>
           </View>
         </View>
-      </LinearGradient>
+      </LinearGradientWrapper>
     </Animated.View>
   );
 }

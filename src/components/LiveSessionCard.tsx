@@ -6,7 +6,7 @@ import {
   Animated,
 } from 'react-native';
 import { Ionicons } from '@expo/vector-icons';
-import { LinearGradient } from 'expo-linear-gradient';
+import { LinearGradientWrapper } from './LinearGradientWrapper';
 
 // Context
 import { SkiSession } from '../context/TrackingContext';
